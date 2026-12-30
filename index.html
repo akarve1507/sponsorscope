@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SponsorScope: entry-level jobs with visa records</title>
+    <meta
+      name="description"
+      content="Entry-level jobs and internships in the US, checked against government visa records, for international students."
+    />
+    <meta name="theme-color" content="#06281c" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="#jobs">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="14" cy="14" r="10" />
+            <path d="m21.5 21.5 7 7M9.5 14.3l3.2 3.2 6-6.6" />
+          </svg>
+          SponsorScope
+        </a>
+        <nav aria-label="Main">
+          <a href="#jobs">Jobs</a>
+          <a href="#companies">Companies</a>
+          <a href="#states">States</a>
+          <a href="#saved">My list<b id="saved-count" hidden></b></a>
+          <a href="#about">How it works</a>
+        </nav>
+      </div>
+    </header>
+    <main id="page"></main>
+    <footer>
+      <div class="wrap">
+        <p>
+          Past sponsorship is not a promise. Always ask the employer, and check your own case with your school’s
+          international office.
+        </p>
+        <p>Made by <a href="https://www.anushakarve.com/">Anusha Karve</a></p>
+      </div>
+    </footer>
+    <dialog id="company-panel" aria-label="Company"></dialog>
+    <noscript>SponsorScope needs JavaScript to show jobs.</noscript>
+  </body>
+</html>
